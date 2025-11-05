@@ -4,7 +4,6 @@ namespace CollegeManagementAPI.Services.mailService
 {
     public class EmailService
     {
-
         public void OnStudnetedCreated(Student student)
         {
             Console.WriteLine
